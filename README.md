@@ -18,7 +18,7 @@ A simple console Hangman game where you guess the secret word one letter at a ti
 From the project folder:
 
 ```bash
-python main.py
+python HangmanGame.py
 ```
 
 ## How to Play
@@ -31,5 +31,5 @@ python main.py
 
 ## Project Structure
 
-- `main.py` — game logic
+- `HangmanGame.py` — game logic
 - `README.md` — project instructions
